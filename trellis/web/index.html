@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trellis</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<aside id="finder">
+  <form id="search" role="search">
+    <label for="q">Search</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="tag:rust AND backlinks>2">
+    <p id="summary" role="status"></p>
+  </form>
+  <nav id="shortcuts" aria-label="Saved searches"></nav>
+  <ol id="results"></ol>
+  <footer id="stats"></footer>
+</aside>
+<main>
+  <div id="controls">
+    <label>Depth <input id="depth" type="range" min="1" max="4" value="1"><output id="depth-value">1</output></label>
+    <label><input id="tags" type="checkbox"> Tags</label>
+    <label><input id="symbols" type="checkbox"> Headings and symbols</label>
+    <label><input id="broken" type="checkbox" checked> Broken links</label>
+    <button id="fit" type="button">Fit</button>
+  </div>
+  <svg id="graph" role="group" aria-label="Neighborhood graph">
+    <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 1 7 4 0 7z"/></marker></defs>
+    <g id="view"><g id="edges"></g><g id="nodes"></g></g>
+  </svg>
+  <div id="legend" aria-hidden="true"></div>
+  <p id="graph-status" role="status"></p>
+  <div id="tip" hidden></div>
+</main>
+<article id="detail" tabindex="-1" aria-label="File details"></article>
+<script src="/app.js"></script>
+</body>
+</html>
