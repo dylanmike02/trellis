@@ -111,3 +111,7 @@ pytest
 ```
 
 Bump `INDEX_VERSION` in `trellis/db.py` when the schema or parser output changes; old indexes then rebuild themselves.
+
+## License
+
+[MIT](LICENSE)
